@@ -718,5 +718,10 @@
   "desc": "hand coming from the right, thumb and finger pinching salt",
   "w": 487,
   "h": 186
+ },
+ "garden_hand_nails_down": {
+  "desc": "hand seen from the back, fingers pointing down, visible fingernails with white tips, blue sleeve cuff",
+  "w": 470,
+  "h": 573
  }
 }

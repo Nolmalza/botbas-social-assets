@@ -763,5 +763,20 @@
   "desc": "toilet paper roll seen end on, white circle with brown cardboard core and spin marks",
   "w": 380,
   "h": 380
+ },
+ "hoodie_front_flat": {
+  "desc": "coral hoodie front view flat, kangaroo pocket, two silver eyelets, no drawstring",
+  "w": 704,
+  "h": 618
+ },
+ "safety_pin_closed": {
+  "desc": "large closed silver safety pin, horizontal, clasp head on the right",
+  "w": 286,
+  "h": 56
+ },
+ "pinch_hand_empty": {
+  "desc": "arm from the right with thumb and finger pinching, nothing held",
+  "w": 156,
+  "h": 54
  }
 }

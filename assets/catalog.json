@@ -733,5 +733,35 @@
   "desc": "small brown dust mite bug seen from above, no face",
   "w": 146,
   "h": 108
+ },
+ "toilet_roll_standing": {
+  "desc": "white toilet paper roll standing upright, brown cardboard core visible on top, loose sheet on the right",
+  "w": 390,
+  "h": 373
+ },
+ "scent_waves_pink": {
+  "desc": "three wavy pink and purple fragrance lines rising",
+  "w": 179,
+  "h": 259
+ },
+ "oil_dropper": {
+  "desc": "glass pipette dropper with dark rubber bulb and amber oil, vertical, tip at bottom",
+  "w": 110,
+  "h": 318
+ },
+ "toilet_roll_core_closeup": {
+  "desc": "close view into a toilet roll from above, big brown cardboard core with inner wall",
+  "w": 720,
+  "h": 435
+ },
+ "toilet_holder_arm": {
+  "desc": "chrome wall toilet paper holder, wall plate and horizontal arm",
+  "w": 240,
+  "h": 123
+ },
+ "toilet_roll_end_face": {
+  "desc": "toilet paper roll seen end on, white circle with brown cardboard core and spin marks",
+  "w": 380,
+  "h": 380
  }
 }

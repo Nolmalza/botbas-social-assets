@@ -723,5 +723,15 @@
   "desc": "hand seen from the back, fingers pointing down, visible fingernails with white tips, blue sleeve cuff",
   "w": 470,
   "h": 573
+ },
+ "plush_bear_back": {
+  "desc": "brown plush bear toy seen from the back, no face, round ears, tail and back seam",
+  "w": 313,
+  "h": 358
+ },
+ "dust_mite_bug": {
+  "desc": "small brown dust mite bug seen from above, no face",
+  "w": 146,
+  "h": 108
  }
 }

@@ -818,5 +818,20 @@
   "desc": "small blob of green liquid soap",
   "w": 110,
   "h": 65
+ },
+ "wood_screw_side": {
+  "desc": "silver wood screw horizontal, pointed tip left, flat head right",
+  "w": 178,
+  "h": 95
+ },
+ "screwdriver_side": {
+  "desc": "red handled screwdriver lying horizontal, tip on the left",
+  "w": 519,
+  "h": 114
+ },
+ "tape_screw_wrap": {
+  "desc": "cream masking tape folded around a screw head and screwdriver tip, horizontal",
+  "w": 154,
+  "h": 115
  }
 }

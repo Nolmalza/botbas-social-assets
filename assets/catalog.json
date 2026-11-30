@@ -888,5 +888,50 @@
   "desc": "old tan nylon stocking leg lying flat, foot on the left, side view",
   "w": 371,
   "h": 127
+ },
+ "downlight_can_cutaway": {
+  "desc": "recessed ceiling downlight can cut open, opening at bottom, with trim ring",
+  "w": 374,
+  "h": 267
+ },
+ "reflector_bulb_face_down": {
+  "desc": "screw in reflector light bulb, base up, wide flat face down",
+  "w": 232,
+  "h": 204
+ },
+ "tape_handle_folded": {
+  "desc": "brown tape stuck on a surface with both ends folded together into a hanging pull tab",
+  "w": 206,
+  "h": 190
+ },
+ "arm_pinch_up_left": {
+  "desc": "arm from lower right reaching up left, thumb and finger pinching",
+  "w": 475,
+  "h": 507
+ },
+ "curved_turn_arrow": {
+  "desc": "orange curved arrow showing turning motion",
+  "w": 374,
+  "h": 106
+ },
+ "wall_rocker_switch_plate": {
+  "desc": "white wall rocker switch plate, empty rocker area",
+  "w": 241,
+  "h": 291
+ },
+ "arm_finger_press_lower_left": {
+  "desc": "arm from lower left pressing with one finger",
+  "w": 225,
+  "h": 349
+ },
+ "step_ladder_green": {
+  "desc": "small green step ladder with yellow steps, front view",
+  "w": 262,
+  "h": 392
+ },
+ "tape_strip_flat": {
+  "desc": "short flat strip of brown tape",
+  "w": 402,
+  "h": 36
  }
 }

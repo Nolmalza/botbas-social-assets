@@ -788,5 +788,35 @@
   "desc": "black permanent marker pen, tip pointing down-left, diagonal",
   "w": 196,
   "h": 223
+ },
+ "soap_pump_head": {
+  "desc": "blue soap dispenser pump head with white stem, nozzle pointing left",
+  "w": 316,
+  "h": 250
+ },
+ "soap_pump_bottle": {
+  "desc": "clear soap dispenser bottle with green liquid soap and blue collar, no pump head",
+  "w": 320,
+  "h": 422
+ },
+ "hair_tie_wrap_band": {
+  "desc": "one turn of a pink hair tie wrapped round a tube, front view",
+  "w": 114,
+  "h": 42
+ },
+ "soap_cupped_hand": {
+  "desc": "cupped open hand palm up with forearm from the left",
+  "w": 582,
+  "h": 268
+ },
+ "press_finger_hand": {
+  "desc": "hand with index finger pressing down, arm from upper right",
+  "w": 496,
+  "h": 252
+ },
+ "soap_gel_blob": {
+  "desc": "small blob of green liquid soap",
+  "w": 110,
+  "h": 65
  }
 }

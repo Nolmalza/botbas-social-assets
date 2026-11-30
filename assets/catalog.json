@@ -833,5 +833,45 @@
   "desc": "cream masking tape folded around a screw head and screwdriver tip, horizontal",
   "w": 154,
   "h": 115
+ },
+ "towel_pad_side": {
+  "desc": "thick coral folded towel pad with fluffy top and white stripe, side view",
+  "w": 719,
+  "h": 124
+ },
+ "shirt_button_tilted": {
+  "desc": "big white four hole shirt button, slightly tilted view",
+  "w": 126,
+  "h": 82
+ },
+ "towel_pad_lip": {
+  "desc": "front fluffy edge of the coral towel pad that covers sunken objects",
+  "w": 715,
+  "h": 84
+ },
+ "shirt_band_blue": {
+  "desc": "light blue shirt fabric strip with stitches, side view",
+  "w": 739,
+  "h": 49
+ },
+ "shirt_crease_bump": {
+  "desc": "light blue fabric wrinkle bump",
+  "w": 114,
+  "h": 52
+ },
+ "iron_arm_fist": {
+  "desc": "arm and fist from the upper right holding an iron handle",
+  "w": 285,
+  "h": 257
+ },
+ "heat_dial_face": {
+  "desc": "round temperature dial with coloured heat dots from cool to hot, no pointer",
+  "w": 229,
+  "h": 229
+ },
+ "towel_pile_closeup": {
+  "desc": "close up of a thick coral towel with fluffy loops, side view",
+  "w": 819,
+  "h": 189
  }
 }

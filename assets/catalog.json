@@ -933,5 +933,35 @@
   "desc": "short flat strip of brown tape",
   "w": 402,
   "h": 36
+ },
+ "spaghetti_bundle": {
+  "desc": "standing bundle of dry spaghetti strands with a red band",
+  "w": 163,
+  "h": 411
+ },
+ "candle_wax_with_wick": {
+  "desc": "low cream candle wax with short wick, sits inside a candle jar",
+  "w": 354,
+  "h": 148
+ },
+ "small_flame": {
+  "desc": "small orange and yellow teardrop flame",
+  "w": 82,
+  "h": 116
+ },
+ "spaghetti_strand_dry": {
+  "desc": "one long dry uncooked spaghetti strand, vertical, charred tip at bottom",
+  "w": 32,
+  "h": 552
+ },
+ "wheat_ear": {
+  "desc": "golden wheat ear on a stalk",
+  "w": 126,
+  "h": 330
+ },
+ "wooden_matchstick_side": {
+  "desc": "wooden matchstick horizontal, red head on the left",
+  "w": 442,
+  "h": 62
  }
 }

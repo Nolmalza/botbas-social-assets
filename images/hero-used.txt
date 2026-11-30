@@ -40,3 +40,4 @@ b28c8c8c8c8ceaea 2026-11-27__pbakaus__impeccable
 1092e8e0b0e8e886 2026-11-28__n8n-io__nod
 66654d3161e56165 2026-11-28__heygen-com__hyperframes
 011838243c180000 2026-11-29__HKUDS__DeepTutor
+0282c6c29088cc91 2026-11-30__coreyhaines31__marketingskills

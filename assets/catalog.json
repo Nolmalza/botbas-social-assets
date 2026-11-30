@@ -873,5 +873,20 @@
   "desc": "close up of a thick coral towel with fluffy loops, side view",
   "w": 819,
   "h": 189
+ },
+ "wooden_garden_stake": {
+  "desc": "upright wooden garden stake with pointed bottom",
+  "w": 59,
+  "h": 485
+ },
+ "tomato_plant_young": {
+  "desc": "young tomato plant with green stem, leaves and two red tomatoes, no pot",
+  "w": 256,
+  "h": 532
+ },
+ "stocking_leg_flat": {
+  "desc": "old tan nylon stocking leg lying flat, foot on the left, side view",
+  "w": 371,
+  "h": 127
  }
 }

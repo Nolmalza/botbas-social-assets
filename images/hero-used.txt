@@ -42,3 +42,4 @@ b28c8c8c8c8ceaea 2026-11-27__pbakaus__impeccable
 011838243c180000 2026-11-29__HKUDS__DeepTutor
 0282c6c29088cc91 2026-11-30__coreyhaines31__marketingskills
 8185c0f080800703 2026-11-30__bradautomates__claude-video
+06f2b6a68028ac90 2026-12-01__pingdotgg__t3code

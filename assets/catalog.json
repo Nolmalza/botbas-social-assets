@@ -963,5 +963,20 @@
   "desc": "wooden matchstick horizontal, red head on the left",
   "w": 442,
   "h": 62
+ },
+ "clear_water_tub": {
+  "desc": "wide see-through plastic tub filled with water, front view",
+  "w": 611,
+  "h": 406
+ },
+ "raw_pork_slice": {
+  "desc": "single raw pink pork slice with white fat edge, flat, top view",
+  "w": 153,
+  "h": 97
+ },
+ "zip_bag_flat_lying": {
+  "desc": "large clear zip bag lying flat with blue zip strip on the top edge, top view",
+  "w": 658,
+  "h": 398
  }
 }

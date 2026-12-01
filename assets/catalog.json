@@ -1028,5 +1028,15 @@
   "desc": "zoomed cocoa lump cut open, dark wet shell, light dry centre, yellow fat dots",
   "w": 360,
   "h": 360
+ },
+ "makeup_remover_bottle": {
+  "desc": "clear bottle of pink make-up remover with white cap, no label text",
+  "w": 167,
+  "h": 319
+ },
+ "cotton_pad_round": {
+  "desc": "round white cotton make-up pad with stitched inner ring",
+  "w": 175,
+  "h": 175
  }
 }

@@ -988,5 +988,20 @@
   "desc": "three curly light blue wind breeze lines blowing to the left",
   "w": 236,
   "h": 230
+ },
+ "shower_curtain_blue_open": {
+  "desc": "light blue shower curtain with folds, hanging, no rings",
+  "w": 579,
+  "h": 398
+ },
+ "curtain_ring_silver": {
+  "desc": "single silver shower curtain ring, upright oval loop",
+  "w": 68,
+  "h": 102
+ },
+ "white_stick_candle_unlit": {
+  "desc": "unlit cream stick candle, tilted, wick at upper right",
+  "w": 212,
+  "h": 186
  }
 }

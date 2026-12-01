@@ -123,3 +123,4 @@
 2026-11-30 | balongtun | 2026-11-30__balongtun-us-estate-tax-myths.html | 1295892436946279_122134377657485051
 2026-11-30 | pipvps | 2026-11-30__pipvps-multiple-mt5-separate-folders.html | 1524866904032846_122113497693545831
 2026-11-30 | copysync | 2026-11-30__copysync-survivorship-bias-leaderboard.html | 1460126263846229_122113146933546884
+2026-12-01 | pipguard | 2026-12-01__pipguard-effective-leverage.html | 1455065131014516_122114461773531714

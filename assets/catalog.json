@@ -1038,5 +1038,25 @@
   "desc": "round white cotton make-up pad with stitched inner ring",
   "w": 175,
   "h": 175
+ },
+ "plush_blanket_spread": {
+  "desc": "fluffy lavender plush blanket spread flat, seen slightly from above, scalloped soft edges",
+  "w": 828,
+  "h": 353
+ },
+ "fluff_fibre_tuft": {
+  "desc": "small tuft of soft upright light purple plush fibres, fluffy",
+  "w": 154,
+  "h": 74
+ },
+ "matted_fibre_clump": {
+  "desc": "small matted tangled clump of plush fibres, darker purple",
+  "w": 145,
+  "h": 102
+ },
+ "wide_tooth_comb": {
+  "desc": "orange wide tooth comb with five thick widely spaced teeth pointing down",
+  "w": 258,
+  "h": 159
  }
 }

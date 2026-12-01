@@ -1003,5 +1003,30 @@
   "desc": "unlit cream stick candle, tilted, wick at upper right",
   "w": 212,
   "h": 186
+ },
+ "glass_mug_big": {
+  "desc": "large see-through glass mug with handle, empty, front view",
+  "w": 556,
+  "h": 455
+ },
+ "cocoa_clump": {
+  "desc": "lumpy brown cocoa powder clump with dusty light spots",
+  "w": 116,
+  "h": 100
+ },
+ "cocoa_powder_mound": {
+  "desc": "mound of dry brown cocoa powder at the bottom of a mug",
+  "w": 350,
+  "h": 136
+ },
+ "milk_jug_pouring": {
+  "desc": "white milk jug with handle on the left, spout on the right",
+  "w": 261,
+  "h": 174
+ },
+ "cocoa_lump_cutaway": {
+  "desc": "zoomed cocoa lump cut open, dark wet shell, light dry centre, yellow fat dots",
+  "w": 360,
+  "h": 360
  }
 }

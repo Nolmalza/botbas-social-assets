@@ -978,5 +978,15 @@
   "desc": "large clear zip bag lying flat with blue zip strip on the top edge, top view",
   "w": 658,
   "h": 398
+ },
+ "bath_towel_spread": {
+  "desc": "coral bath towel spread flat on a table seen in perspective, two white stripes at each end",
+  "w": 860,
+  "h": 340
+ },
+ "breeze_lines": {
+  "desc": "three curly light blue wind breeze lines blowing to the left",
+  "w": 236,
+  "h": 230
  }
 }

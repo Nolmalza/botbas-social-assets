@@ -130,3 +130,4 @@
 2026-12-02 | pipguard | 2026-12-02__pipguard-pre-trade-checklist.html | 1455065131014516_122114710335531714
 2026-12-02 | balongtun | 2026-12-02__balongtun-feeder-fund-vs-etf.html | 1295892436946279_122135132931485051
 2026-12-02 | pipvps | 2026-12-02__pipvps-dedicated-no-browsing.html | 1524866904032846_122114256297545831
+2026-12-02 | copysync | 2026-12-02__copysync-false-breakout-wait-close-v2.html | 1460126263846229_122114020281546884

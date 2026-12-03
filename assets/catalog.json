@@ -1128,5 +1128,25 @@
   "desc": "clear plastic dome cover for microwave food with a small handle and vent holes",
   "w": 600,
   "h": 324
+ },
+ "cling_film_roll": {
+  "desc": "roll of clear kitchen cling film with loose sheet end, lying horizontally",
+  "w": 248,
+  "h": 126
+ },
+ "breakfast_cup_open": {
+  "desc": "clear breakfast food cup without lid, filled with orange soup, front view",
+  "w": 270,
+  "h": 312
+ },
+ "cling_film_over_rim": {
+  "desc": "clear cling film sheet draped over a cup mouth, edges folded down",
+  "w": 318,
+  "h": 100
+ },
+ "cup_screw_lid": {
+  "desc": "teal screw-on lid for a food cup, side view",
+  "w": 300,
+  "h": 108
  }
 }

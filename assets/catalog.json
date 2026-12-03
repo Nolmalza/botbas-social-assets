@@ -1058,5 +1058,15 @@
   "desc": "orange wide tooth comb with five thick widely spaced teeth pointing down",
   "w": 258,
   "h": 159
+ },
+ "orange_peel_curl": {
+  "desc": "curled piece of orange peel with white pith inside",
+  "w": 152,
+  "h": 82
+ },
+ "orange_fruit_whole": {
+  "desc": "whole round orange fruit with stem and leaf",
+  "w": 183,
+  "h": 202
  }
 }

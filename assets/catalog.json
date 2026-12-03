@@ -1083,5 +1083,15 @@
   "desc": "single light blue ice cube with white highlight",
   "w": 42,
   "h": 15
+ },
+ "leather_belt_hanging": {
+  "desc": "leather belt hanging folded at top, gold buckle at bottom",
+  "w": 66,
+  "h": 322
+ },
+ "scarf_hanging_striped": {
+  "desc": "folded scarf hanging with two stripes and fringe",
+  "w": 90,
+  "h": 339
  }
 }

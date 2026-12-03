@@ -1113,5 +1113,20 @@
   "desc": "lilac pillowcase folded closed around a bed linen set",
   "w": 319,
   "h": 169
+ },
+ "microwave_front": {
+  "desc": "white microwave oven front view, closed door with dark window, control knobs on right",
+  "w": 449,
+  "h": 289
+ },
+ "rice_ring_donut": {
+  "desc": "cooked white rice spread in a donut ring with empty centre, three quarter view",
+  "w": 543,
+  "h": 215
+ },
+ "microwave_food_cover": {
+  "desc": "clear plastic dome cover for microwave food with a small handle and vent holes",
+  "w": 600,
+  "h": 324
  }
 }

@@ -1068,5 +1068,20 @@
   "desc": "whole round orange fruit with stem and leaf",
   "w": 183,
   "h": 202
+ },
+ "lettuce_leaf_wilted": {
+  "desc": "wilted drooping lettuce leaf, dull olive green, lying slumped",
+  "w": 150,
+  "h": 41
+ },
+ "lettuce_leaf_crisp": {
+  "desc": "fresh crisp green lettuce leaf standing upright with ruffled edge",
+  "w": 26,
+  "h": 16
+ },
+ "ice_cube_single": {
+  "desc": "single light blue ice cube with white highlight",
+  "w": 42,
+  "h": 15
  }
 }

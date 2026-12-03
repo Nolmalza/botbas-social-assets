@@ -1093,5 +1093,25 @@
   "desc": "folded scarf hanging with two stripes and fringe",
   "w": 90,
   "h": 339
+ },
+ "pillowcase_open_back_lilac": {
+  "desc": "back edge and dark opening of an upright lilac pillowcase",
+  "w": 399,
+  "h": 74
+ },
+ "folded_sheet_stack_lilac": {
+  "desc": "neat stack of three folded lilac bed linens",
+  "w": 299,
+  "h": 199
+ },
+ "pillowcase_open_front_lilac": {
+  "desc": "front panel of an upright lilac dotted pillowcase with open top",
+  "w": 440,
+  "h": 268
+ },
+ "pillowcase_bundle_lilac": {
+  "desc": "lilac pillowcase folded closed around a bed linen set",
+  "w": 319,
+  "h": 169
  }
 }

@@ -1148,5 +1148,20 @@
   "desc": "teal screw-on lid for a food cup, side view",
   "w": 300,
   "h": 108
+ },
+ "pencil_diag_yellow": {
+  "desc": "yellow pencil with pink eraser, diagonal, tip pointing down-left",
+  "w": 26,
+  "h": 16
+ },
+ "milk_bottle_white": {
+  "desc": "empty opaque white plastic milk bottle with blue cap, no label",
+  "w": 230,
+  "h": 462
+ },
+ "plant_label_blank_stake": {
+  "desc": "blank white plastic plant label stake with pointed bottom",
+  "w": 140,
+  "h": 350
  }
 }

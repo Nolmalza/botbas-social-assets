@@ -1163,5 +1163,20 @@
   "desc": "blank white plastic plant label stake with pointed bottom",
   "w": 140,
   "h": 350
+ },
+ "drying_rail_pair_end": {
+  "desc": "two drying rails seen end on, on A shaped legs",
+  "w": 438,
+  "h": 494
+ },
+ "comforter_m_drape_side": {
+  "desc": "lilac quilt draped over two rails in an M shape, side view",
+  "w": 662,
+  "h": 424
+ },
+ "comforter_held_flat": {
+  "desc": "lilac quilted comforter hanging flat, held from the top, front view",
+  "w": 499,
+  "h": 429
  }
 }

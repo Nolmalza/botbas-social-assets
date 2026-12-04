@@ -136,3 +136,4 @@
 2026-12-03 | pipvps | 2026-12-03__pipvps-windows-vs-linux-vps.html | 1524866904032846_122114604387545831
 2026-12-03 | copysync | 2026-12-03__copysync-open-trades-before-copy.html | 1460126263846229_122114436855546884
 2026-12-04 | balongtun | 2026-12-04__balongtun-tracking-difference.html | 1295892436946279_122135983299485051
+2026-12-04 | pipvps | 2026-12-04__pipvps-rdp-cannot-connect-checklist-v2.html | 1524866904032846_122114985297545831

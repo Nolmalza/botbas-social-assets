@@ -1178,5 +1178,15 @@
   "desc": "lilac quilted comforter hanging flat, held from the top, front view",
   "w": 499,
   "h": 429
+ },
+ "cardboard_shim_piece": {
+  "desc": "small brown corrugated cardboard rectangle, standing",
+  "w": 98,
+  "h": 133
+ },
+ "magnetic_catch_side": {
+  "desc": "white cabinet magnetic catch block with grey magnet face on the right, side view",
+  "w": 232,
+  "h": 139
  }
 }

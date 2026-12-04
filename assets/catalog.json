@@ -1213,5 +1213,25 @@
   "desc": "flat grey blue serving tray seen from the side",
   "w": 398,
   "h": 52
+ },
+ "handheld_shower_head": {
+  "desc": "handheld shower head with handle upright, facing left",
+  "w": 214,
+  "h": 692
+ },
+ "shower_holder_back_plate": {
+  "desc": "white wall plate of a hand shower holder",
+  "w": 210,
+  "h": 170
+ },
+ "shower_holder_collar": {
+  "desc": "grey cup collar of a hand shower holder, front",
+  "w": 152,
+  "h": 96
+ },
+ "rubber_band_turn_tan": {
+  "desc": "one turn of a tan rubber band round a handle, front view",
+  "w": 114,
+  "h": 40
  }
 }

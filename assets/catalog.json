@@ -1233,5 +1233,10 @@
   "desc": "one turn of a tan rubber band round a handle, front view",
   "w": 114,
   "h": 40
+ },
+ "wood_tabletop_grain": {
+  "desc": "brown wooden table top with grain lines and two short legs",
+  "w": 800,
+  "h": 420
  }
 }

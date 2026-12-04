@@ -1188,5 +1188,30 @@
   "desc": "white cabinet magnetic catch block with grey magnet face on the right, side view",
   "w": 232,
   "h": 139
+ },
+ "soup_pot_orange": {
+  "desc": "orange pot filled with soup, two handles",
+  "w": 282,
+  "h": 173
+ },
+ "tall_glass_wide_empty": {
+  "desc": "tall wide empty drinking glass, see-through",
+  "w": 308,
+  "h": 414
+ },
+ "zip_bag_mouth_folded_cuff": {
+  "desc": "zip bag mouth folded down over a glass rim with blue zip strip",
+  "w": 335,
+  "h": 108
+ },
+ "soup_ladle_tilted": {
+  "desc": "steel soup ladle with orange soup, handle up right",
+  "w": 296,
+  "h": 204
+ },
+ "grey_tray_flat": {
+  "desc": "flat grey blue serving tray seen from the side",
+  "w": 398,
+  "h": 52
  }
 }

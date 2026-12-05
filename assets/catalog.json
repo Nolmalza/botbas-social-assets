@@ -1293,5 +1293,25 @@
   "desc": "hand wearing a blue sock as mitten, arm from the right, fingers pointing left",
   "w": 616,
   "h": 206
+ },
+ "long_arm_press_up_right": {
+  "desc": "long arm from lower left pressing with one finger, extends off frame",
+  "w": 742,
+  "h": 964
+ },
+ "masking_tape_piece_gold": {
+  "desc": "short piece of golden masking tape with notched ends",
+  "w": 130,
+  "h": 55
+ },
+ "pendant_lamps_three_off": {
+  "desc": "three small blue pendant lamps hanging in a row, bulbs off",
+  "w": 465,
+  "h": 172
+ },
+ "switch_plate_three_gang": {
+  "desc": "wide white wall switch plate with three plain rocker switches",
+  "w": 561,
+  "h": 361
  }
 }

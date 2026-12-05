@@ -1333,5 +1333,20 @@
   "desc": "blue plastic storage box lid, side view",
   "w": 589,
   "h": 99
+ },
+ "knit_top_pink": {
+  "desc": "soft pink knit top folded flat, front view",
+  "w": 339,
+  "h": 249
+ },
+ "bra_flat_mint": {
+  "desc": "mint green bra laundry item lying flat, front view, straps up",
+  "w": 407,
+  "h": 189
+ },
+ "pillowcase_tied_lilac": {
+  "desc": "lilac pillowcase used as laundry bag, gathered neck at top tied closed",
+  "w": 382,
+  "h": 355
  }
 }

@@ -1313,5 +1313,25 @@
   "desc": "wide white wall switch plate with three plain rocker switches",
   "w": 561,
   "h": 361
+ },
+ "storage_box_back": {
+  "desc": "inside and rim of an open clear plastic storage box, draw behind contents",
+  "w": 559,
+  "h": 353
+ },
+ "newspaper_ball": {
+  "desc": "crumpled ball of grey newspaper",
+  "w": 38,
+  "h": 15
+ },
+ "storage_box_front": {
+  "desc": "see through front wall of an open plastic storage box",
+  "w": 559,
+  "h": 319
+ },
+ "storage_box_lid": {
+  "desc": "blue plastic storage box lid, side view",
+  "w": 589,
+  "h": 99
  }
 }

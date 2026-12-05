@@ -1238,5 +1238,30 @@
   "desc": "brown wooden table top with grain lines and two short legs",
   "w": 800,
   "h": 420
+ },
+ "ceramic_bowl_back": {
+  "desc": "inside rim of a wide white ceramic bowl, draw behind contents",
+  "w": 560,
+  "h": 160
+ },
+ "brown_sugar_loose": {
+  "desc": "mound of loose soft brown sugar",
+  "w": 424,
+  "h": 147
+ },
+ "brown_sugar_lump": {
+  "desc": "hard cracked rock of brown sugar",
+  "w": 368,
+  "h": 232
+ },
+ "damp_paper_towel": {
+  "desc": "damp white paper kitchen towel draped flat with blue wet spots",
+  "w": 501,
+  "h": 148
+ },
+ "ceramic_bowl_front": {
+  "desc": "front wall of a wide white ceramic bowl with blue stripe",
+  "w": 560,
+  "h": 202
  }
 }

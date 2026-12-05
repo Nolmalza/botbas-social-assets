@@ -1278,5 +1278,20 @@
   "desc": "half of a brown cracked eggshell, empty, cup shape",
   "w": 180,
   "h": 93
+ },
+ "sock_mitten_thumb": {
+  "desc": "thumb part of a blue sock worn as a mitten, goes behind the object held",
+  "w": 166,
+  "h": 130
+ },
+ "big_plant_leaf": {
+  "desc": "large single green houseplant leaf lying horizontal, stem end at left, tip at right, clean",
+  "w": 542,
+  "h": 125
+ },
+ "sock_mitten_hand_left": {
+  "desc": "hand wearing a blue sock as mitten, arm from the right, fingers pointing left",
+  "w": 616,
+  "h": 206
  }
 }

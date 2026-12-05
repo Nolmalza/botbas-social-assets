@@ -1263,5 +1263,20 @@
   "desc": "front wall of a wide white ceramic bowl with blue stripe",
   "w": 560,
   "h": 202
+ },
+ "thermos_cutaway_open": {
+  "desc": "stainless steel bottle cut open at the front showing the empty inside, no cap",
+  "w": 320,
+  "h": 590
+ },
+ "eggshell_bits": {
+  "desc": "small pile of broken brown eggshell pieces",
+  "w": 165,
+  "h": 68
+ },
+ "eggshell_half": {
+  "desc": "half of a brown cracked eggshell, empty, cup shape",
+  "w": 180,
+  "h": 93
  }
 }

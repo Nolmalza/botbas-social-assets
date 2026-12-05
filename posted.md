@@ -138,3 +138,4 @@
 2026-12-04 | balongtun | 2026-12-04__balongtun-tracking-difference.html | 1295892436946279_122135983299485051
 2026-12-04 | pipvps | 2026-12-04__pipvps-rdp-cannot-connect-checklist-v2.html | 1524866904032846_122114985297545831
 2026-12-04 | copysync | 2026-12-04__copysync-effective-leverage.html | 1460126263846229_122114869665546884
+2026-12-05 | pipguard | 2026-12-05__pipguard-dont-widen-stop-loss.html | 1455065131014516_122115459111531714

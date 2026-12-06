@@ -52,3 +52,4 @@ b28c8c8c8c8ceaea 2026-11-27__pbakaus__impeccable
 127171ec86cfce17 2026-12-05__Nutlope__hallmark
 16124a5a46835888 2026-12-05__harry0703__MoneyPrinterTurbo
 04cc8404cc4e6e6a 2026-12-06__mattpocock__skills
+00008082b2800000 2026-12-06__browser-use__browser-use

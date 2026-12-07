@@ -54,3 +54,4 @@ b28c8c8c8c8ceaea 2026-11-27__pbakaus__impeccable
 04cc8404cc4e6e6a 2026-12-06__mattpocock__skills
 00008082b2800000 2026-12-06__browser-use__browser-use
 c4696b2b8bcb0ab9 2026-12-07__affaan-m__ecc
+c08d9e520c884080 2026-12-07__unslothai__unsloth

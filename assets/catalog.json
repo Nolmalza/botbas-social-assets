@@ -1358,5 +1358,10 @@
   "desc": "closed mini sandwich maker, cream body, front view",
   "w": 559,
   "h": 279
+ },
+ "sand_mound": {
+  "desc": "mound of dry light tan sand with grain speckles",
+  "w": 439,
+  "h": 144
  }
 }

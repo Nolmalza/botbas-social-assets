@@ -1348,5 +1348,15 @@
   "desc": "lilac pillowcase used as laundry bag, gathered neck at top tied closed",
   "w": 382,
   "h": 355
+ },
+ "sandwich_maker_open": {
+  "desc": "open mini sandwich maker, cream body, dark ridged plates, lid up",
+  "w": 559,
+  "h": 569
+ },
+ "sandwich_maker_closed": {
+  "desc": "closed mini sandwich maker, cream body, front view",
+  "w": 559,
+  "h": 279
  }
 }

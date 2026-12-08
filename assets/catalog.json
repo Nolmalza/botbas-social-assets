@@ -1363,5 +1363,10 @@
   "desc": "mound of dry light tan sand with grain speckles",
   "w": 439,
   "h": 144
+ },
+ "door_edge_two_knobs": {
+  "desc": "interior door seen edge on with latch plate and a round knob on each side, no latch bolt",
+  "w": 556,
+  "h": 681
  }
 }

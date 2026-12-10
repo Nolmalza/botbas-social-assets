@@ -1368,5 +1368,15 @@
   "desc": "interior door seen edge on with latch plate and a round knob on each side, no latch bolt",
   "w": 556,
   "h": 681
+ },
+ "white_tshirt_flat": {
+  "desc": "white short sleeve t-shirt front view, clean",
+  "w": 570,
+  "h": 440
+ },
+ "curry_stain_yellow": {
+  "desc": "yellow curry turmeric stain splatter",
+  "w": 234,
+  "h": 186
  }
 }

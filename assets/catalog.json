@@ -1378,5 +1378,15 @@
   "desc": "yellow curry turmeric stain splatter",
   "w": 234,
   "h": 186
+ },
+ "trouser_leg_flat_navy": {
+  "desc": "navy blue trouser leg lying flat horizontally, hem on the left",
+  "w": 707,
+  "h": 147
+ },
+ "trouser_leg_inside_out": {
+  "desc": "trouser leg turned inside out lying flat, pale blue with white stitched seams",
+  "w": 707,
+  "h": 147
  }
 }

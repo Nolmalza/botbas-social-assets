@@ -59,3 +59,4 @@ c08d9e520c884080 2026-12-07__unslothai__unsloth
 01414137666c1919 2026-12-09__clipy-recorder__clipy
 c0a2cccccccccca2 2026-12-10__google__elephant-goldfish-model
 8c0f2f9c9c9c1819 2026-12-10__langbot-app__LangBot
+512361ee28948065 2026-12-11__CherryHQ__cherry-studio

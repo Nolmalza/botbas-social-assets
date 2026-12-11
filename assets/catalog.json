@@ -1398,5 +1398,20 @@
   "desc": "pale yellow block of butter sitting on open wrapping paper",
   "w": 145,
   "h": 15
+ },
+ "bolster_cover_lilac": {
+  "desc": "lilac striped bolster pillow cover lying horizontal, open end on the left",
+  "w": 514,
+  "h": 210
+ },
+ "bolster_pillow_cream": {
+  "desc": "cream bolster pillow lying horizontal",
+  "w": 460,
+  "h": 190
+ },
+ "plastic_bag_open_teal": {
+  "desc": "large open teal plastic bag lying horizontal, mouth on the left",
+  "w": 501,
+  "h": 238
  }
 }

@@ -1388,5 +1388,15 @@
   "desc": "trouser leg turned inside out lying flat, pale blue with white stitched seams",
   "w": 707,
   "h": 147
+ },
+ "butter_knife_with_butter": {
+  "desc": "table knife lying horizontal with a dab of yellow butter on its tip, tip on the left",
+  "w": 320,
+  "h": 35
+ },
+ "butter_block_on_paper": {
+  "desc": "pale yellow block of butter sitting on open wrapping paper",
+  "w": 145,
+  "h": 15
  }
 }

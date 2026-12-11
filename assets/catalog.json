@@ -1418,5 +1418,15 @@
   "desc": "round brown self-adhesive felt pad (chair leg protector), front view",
   "w": 90,
   "h": 90
+ },
+ "minced_pork_sheet_flat": {
+  "desc": "flat thin sheet of raw minced pork, top view",
+  "w": 549,
+  "h": 279
+ },
+ "chopstick_long": {
+  "desc": "single long wooden chopstick lying horizontal",
+  "w": 282,
+  "h": 27
  }
 }

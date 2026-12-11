@@ -1413,5 +1413,10 @@
   "desc": "large open teal plastic bag lying horizontal, mouth on the left",
   "w": 501,
   "h": 238
+ },
+ "felt_pad_round": {
+  "desc": "round brown self-adhesive felt pad (chair leg protector), front view",
+  "w": 90,
+  "h": 90
  }
 }

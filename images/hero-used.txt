@@ -60,3 +60,4 @@ c08d9e520c884080 2026-12-07__unslothai__unsloth
 c0a2cccccccccca2 2026-12-10__google__elephant-goldfish-model
 8c0f2f9c9c9c1819 2026-12-10__langbot-app__LangBot
 512361ee28948065 2026-12-11__CherryHQ__cherry-studio
+06a6868680c093a0 2026-12-12__VoltAgent__awesome-design-md

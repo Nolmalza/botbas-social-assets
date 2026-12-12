@@ -35,7 +35,7 @@ _VOICES_CONFIG_CANDIDATES = [
     os.path.join(os.path.dirname(_HERE), "config", "voices.json"),
 ]
 _VOICES_CONFIG_PATH = _VOICES_CONFIG_CANDIDATES[0]
-_DEFAULT_EDGE_VOICE = "th-TH-PremwadeeNeural"
+_DEFAULT_EDGE_VOICE = "th-TH-NiwatNeural"
 
 
 def _load_voices_config():
@@ -54,7 +54,7 @@ def _load_voices_config():
             "providers": {
                 "edge": {
                     "rate": "+15%",
-                    "fallback_voices": ["th-TH-NiwatNeural"],
+                    "fallback_voices": [],
                     "voices": {"default": _DEFAULT_EDGE_VOICE},
                 },
                 "google": {

@@ -1,19 +1,20 @@
 {
-  "version": 2,
+  "version": 3,
   "default_provider": "edge",
   "default_alias": "default",
+  "note": "Single Thai voice on purpose (owner order 2026-12-12): every alias, including the legacy ElevenLabs id, speaks with the same reliable Edge voice. Do not reintroduce per-character voice splits without an explicit owner order.",
   "aliases": {
     "bas2":  {"edge": "th-TH-NiwatNeural"},
-    "mali":  {"edge": "th-TH-PremwadeeNeural"},
-    "oaw1":  {"edge": "th-TH-PremwadeeNeural"},
-    "7xw5jhann90bnfojq5da": {"edge": "th-TH-PremwadeeNeural"},
-    "default": {"edge": "th-TH-PremwadeeNeural"}
+    "mali":  {"edge": "th-TH-NiwatNeural"},
+    "oaw1":  {"edge": "th-TH-NiwatNeural"},
+    "7xw5jhann90bnfojq5da": {"edge": "th-TH-NiwatNeural"},
+    "default": {"edge": "th-TH-NiwatNeural"}
   },
   "providers": {
     "edge": {
       "rate": "+15%",
-      "fallback_voices": ["th-TH-NiwatNeural"],
-      "voices": {"default": "th-TH-PremwadeeNeural"}
+      "fallback_voices": [],
+      "voices": {"default": "th-TH-NiwatNeural"}
     },
     "google": {
       "model": "chirp-3-hd",

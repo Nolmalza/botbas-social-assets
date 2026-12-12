@@ -18,9 +18,10 @@ Single source of truth for the `reels-engine` service and `reels-worker` ops.
   Verified: real render of `sample_job.json` -> 21.33 s, `tts_provider=edge`, `chars_billed=0`,
   Thai subtitles highlight word by word.
 - **Voice map** `config/voices.json` (copied into the image at `/app/config/voices.json`):
-  `BAS2 -> th-TH-NiwatNeural`; `Mali`, `Oaw1`, legacy id `7XW5JhaNn90bnFojQ5DA` and the default voice
-  -> `th-TH-PremwadeeNeural`; fallback chain `EDGE_FALLBACK_VOICES` (default `th-TH-NiwatNeural`),
-  logged and counted as `tts_voice_fallbacks`.
+  **one single voice for everything** — `BAS2`, `Mali`, `Oaw1`, legacy id `7XW5JhaNn90bnFojQ5DA` and
+  the default all resolve to `th-TH-NiwatNeural` (owner order 2026-12-12; no per-character voice
+  split). `EDGE_FALLBACK_VOICES` is empty; the 3-attempt retry in `app/tts.py` handles transient
+  Edge `NoAudioReceived` failures.
 - **Worker**: `ops/reels_worker.py` + `reels-worker.service` (oneshot, flock) + `reels-worker.timer`
   (every 60 s), logrotate 14 days. Installed and active on the VPS. Queue `/opt/reels-queue`
   (branch `reels-queue`) is read-only here (pull only, never push); state lives in

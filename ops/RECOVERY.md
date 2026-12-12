@@ -88,11 +88,12 @@ inactive (Facebook posting is not part of this flow).
 - Default provider **Edge TTS** (`TTS_PROVIDER=edge`), rate `+15%`, karaoke timings from
   WordBoundary events (per Thai word); if the service sends no word boundaries the renderer falls
   back to proportional phrase timings.
-- Voice map lives in `config/voices.json` (single source for all providers):
-  `BAS2 → th-TH-NiwatNeural`; `Mali`, `Oaw1`, legacy id `7XW5JhaNn90bnFojQ5DA` and the default voice
-  → `th-TH-PremwadeeNeural`. `EDGE_FALLBACK_VOICES` (default `th-TH-NiwatNeural`) is used only when
-  the primary voice fails all 3 attempts; the fallback is logged and counted
-  (`tts_voice_fallbacks` in the job result) — never silent.
+- Voice map lives in `config/voices.json` (single source for all providers) and is deliberately
+  **one voice for every alias** (owner order 2026-12-12): `BAS2`, `Mali`, `Oaw1`, the legacy id
+  `7XW5JhaNn90bnFojQ5DA` and the default voice all speak with `th-TH-NiwatNeural`. Do not restore a
+  per-character split without an explicit owner order. `EDGE_FALLBACK_VOICES` is empty; transient
+  Edge `NoAudioReceived` errors are absorbed by the 3-attempt retry in `app/tts.py`, and any fallback
+  that is configured later is still logged and counted (`tts_voice_fallbacks`) — never silent.
 - TTS cache `data/tts_cache/<key>.{mp3,json}` is keyed on **provider + voice + model + rate + text**,
   so a voice change never reuses another voice's audio. `chars_billed` stays 0 for Edge.
 - **Google Chirp 3 HD**: code and config are prepared (`providers.google`, `chirp-3-hd`, `th-TH`),

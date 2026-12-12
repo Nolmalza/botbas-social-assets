@@ -135,11 +135,12 @@ def fb_upload_photo(page_id, image_url, caption):
 
 def push_results():
     subprocess.run(["git", "add", "results"], check=False)
-    subprocess.run(["git", "pull", "--rebase"], check=False)
     r = subprocess.run(["git", "commit", "-m", "publisher: record job results"],
                        capture_output=True, text=True)
-    if "nothing to commit" not in (r.stdout + r.stderr):
-        subprocess.run(["git", "push"], check=False)
+    if "nothing to commit" in (r.stdout + r.stderr):
+        return
+    subprocess.run(["git", "pull", "--rebase"], check=False)
+    subprocess.run(["git", "push"], check=False)
 
 
 def run_job(job, jid, res_path):

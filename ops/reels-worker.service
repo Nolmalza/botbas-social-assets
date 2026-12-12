@@ -1,0 +1,9 @@
+[Unit]
+Description=reels-queue worker: render via reels-engine, forward to Make webhook
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c 'exec 9>/tmp/reels-worker.lock; flock -n 9 || exit 0; exec /usr/bin/python3 /opt/reels-engine/ops/reels_worker.py'
+TimeoutStartSec=1800

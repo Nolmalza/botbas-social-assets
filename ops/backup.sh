@@ -16,6 +16,7 @@ mkdir -p "$DIR"; chmod 700 "$DIR"
 TS=$(date +%Y%m%d-%H%M)
 OUT="$DIR/reels-engine-$TS.tar.gz"
 ITEMS=(.env)
+[ -d config ] && ITEMS+=(config)
 [ -d data/tts_cache ] && ITEMS+=(data/tts_cache)
 [ -f data/music_history.json ] && ITEMS+=(data/music_history.json)
 [ -d data/jobs ] && ITEMS+=(data/jobs)

@@ -1,0 +1,10 @@
+/var/log/reels-worker.log {
+    daily
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    su root root
+    create 0640 root root
+}

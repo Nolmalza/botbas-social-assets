@@ -71,7 +71,8 @@ def worker():
                 shutil.move(res["cover"], f"{DATA}/files/{jid}.jpg"); j["cover_url"] = f"{PUBLIC_URL}/files/{jid}.jpg"
             j.update(status="done", video_url=f"{PUBLIC_URL}/files/{jid}.mp4", duration=res["duration"],
                      chars=res["chars"], model=res["model"], credits_left=res["credits_left"], music=res.get("music"),
-                     tts_cache_hits=res.get("tts_cache_hits"), tts_new=res.get("tts_new"), chars_billed=res.get("chars_billed"), assets_saved=res.get("assets_saved"))
+                     tts_cache_hits=res.get("tts_cache_hits"), tts_new=res.get("tts_new"), chars_billed=res.get("chars_billed"), assets_saved=res.get("assets_saved"),
+                     tts_provider=res.get("tts_provider"), tts_voice_fallbacks=res.get("tts_voice_fallbacks"))
         except Exception as e:
             traceback.print_exc(); j.update(status="error", error=str(e))
         finally:

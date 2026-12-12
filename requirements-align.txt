@@ -1,0 +1,7 @@
+# Optional host-side forced-alignment dependencies (not part of the reels-engine Docker image).
+# Install with: pip install -r requirements-align.txt --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+torchaudio==2.5.1
+transformers==4.46.3
+soundfile>=0.12
+scipy>=1.11

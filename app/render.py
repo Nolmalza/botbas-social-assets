@@ -1,5 +1,5 @@
 """Render a 9:16 Reel from scenes: image card + karaoke Thai subtitles + voice + lofi."""
-import io, math, os, subprocess, json, random
+import io, math, os, subprocess, json, random, unicodedata
 import numpy as np, requests, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -123,11 +123,174 @@ def phrases_with_times(text, align, voice_offset):
     return out
 
 
+def _gap_tokens(text, a, b, align, fallback_s, fallback_e):
+    out = []
+    i = a
+    has_align = bool(align) and len(align) == len(text)
+    span_len = max(1, b - a)
+    while i < b:
+        space_before = False
+        while i < b and text[i].isspace():
+            space_before = True
+            i += 1
+        if i >= b:
+            break
+        j = i
+        while j < b and not text[j].isspace():
+            j += 1
+        if has_align:
+            cs = float(align[i][1])
+            ce = float(align[j - 1][2])
+        else:
+            cs = fallback_s + (fallback_e - fallback_s) * ((i - a) / span_len)
+            ce = fallback_s + (fallback_e - fallback_s) * ((j - a) / span_len)
+        out.append((text[i:j], cs, max(cs, ce), space_before))
+        i = j
+    trailing_space = b > a and text[b - 1].isspace()
+    return out, trailing_space
+
+
+def _split_long_token(tok, ws, we, max_len=16, target_len=14):
+    L = len(tok)
+    if L <= max_len:
+        return [(tok, ws, we)]
+    n_chunks = math.ceil(L / target_len)
+    out = []
+    pos = 0
+    for c_idx in range(n_chunks):
+        rem = n_chunks - c_idx
+        if rem == 1:
+            end = L
+        else:
+            end = pos + math.ceil((L - pos) / rem)
+            while end < L and unicodedata.category(tok[end]) == "Mn" and end - pos < max_len:
+                end += 1
+            if end >= L:
+                end = pos + math.ceil((L - pos) / rem)
+        chunk = tok[pos:end]
+        if chunk:
+            c_s = ws + (we - ws) * (pos / L)
+            c_e = ws + (we - ws) * (end / L)
+            out.append((chunk, c_s, c_e))
+        pos = end
+        if pos >= L:
+            break
+    return out
+
+
+def phrases_from_timings(text, words, align, voice_offset):
+    if not words:
+        return phrases_with_times(text, align, voice_offset)
+    if not text or not text.strip():
+        return []
+
+    n = len(text)
+    raw_tokens = []
+    cursor = 0
+    pending_space = False
+    last_t = 0.0
+
+    for w_text, ws, we in words:
+        ws = max(0.0, float(ws))
+        we = max(ws, float(we))
+        idx = -1
+        wlen = 0
+        if w_text:
+            idx = text.find(w_text, cursor)
+            if idx >= 0:
+                wlen = len(w_text)
+            elif w_text.strip() and w_text.strip() != w_text:
+                st = w_text.strip()
+                idx = text.find(st, cursor)
+                if idx >= 0:
+                    wlen = len(st)
+        if idx < 0 or wlen == 0:
+            continue
+        if idx > cursor:
+            gtoks, trail_sp = _gap_tokens(text, cursor, idx, align, last_t, ws)
+            for gi, (gt, gs, ge, gsp) in enumerate(gtoks):
+                raw_tokens.append((gt, gs, ge, (pending_space or gsp) if gi == 0 else gsp))
+            pending_space = trail_sp or (pending_space and not gtoks)
+        wtoks, wtrail = _gap_tokens(text, idx, idx + wlen, None, ws, we)
+        for wi, (wt, wts, wte, wsp) in enumerate(wtoks):
+            raw_tokens.append((wt, wts, wte, (pending_space or wsp) if wi == 0 else wsp))
+        pending_space = wtrail
+        cursor = idx + wlen
+        last_t = we
+
+    if cursor < n:
+        end_t = max(last_t, max((float(e) for _, _, e in words), default=last_t))
+        gtoks, _ = _gap_tokens(text, cursor, n, align, last_t, end_t)
+        for gi, (gt, gs, ge, gsp) in enumerate(gtoks):
+            raw_tokens.append((gt, gs, ge, (pending_space or gsp) if gi == 0 else gsp))
+
+    if not raw_tokens:
+        return phrases_with_times(text, align, voice_offset)
+
+    tokens = []
+    for tok, ts, te, sp in raw_tokens:
+        subs = _split_long_token(tok, ts, te)
+        for si, (st, sts, ste) in enumerate(subs):
+            tokens.append((st, sts, ste, sp if si == 0 else False))
+
+    max_phrase = 14
+    break_punct = set(".,!?")
+    phrases = []
+    cur_text = ""
+    cur_start = None
+    cur_sp = True
+
+    def flush():
+        nonlocal cur_text, cur_start
+        if cur_text:
+            phrases.append([cur_text, cur_start + voice_offset, cur_sp])
+            cur_text = ""
+            cur_start = None
+
+    for tok, ts, te, sp in tokens:
+        is_attach_punct = (not sp) and len(tok) <= 2 and all(c in ".,!?ๆ" for c in tok)
+        if cur_text:
+            if sp:
+                flush()
+            elif not is_attach_punct and len(cur_text) + len(tok) > max_phrase:
+                flush()
+        if not cur_text:
+            cur_text = tok
+            cur_start = ts
+            cur_sp = sp if phrases or sp else False
+        else:
+            cur_text += tok
+        if cur_text[-1] in break_punct:
+            flush()
+    flush()
+
+    prev_t = voice_offset
+    for p in phrases:
+        if p[1] < prev_t:
+            p[1] = prev_t
+        prev_t = p[1]
+    return phrases
+
+
+def _p_sp(p):
+    """True when a space should be drawn before this phrase (Thai words inside a phrase stay joined)."""
+    return bool(p[2]) if len(p) > 2 else True
+
+
 def wrap(phrases, d, sz):
     lines = [[]]; f = font(sz, True); sp = d.textlength(" ", font=f)
-    for k, (w, _) in enumerate(phrases):
-        cur = sum(d.textlength(phrases[j][0], font=f) for j in lines[-1]) + sp * len(lines[-1])
-        if lines[-1] and cur + d.textlength(w, font=f) > W - 220:
+
+    def line_width(idx):
+        total = 0.0
+        for i, j in enumerate(idx):
+            total += d.textlength(phrases[j][0], font=f)
+            if i and _p_sp(phrases[j]):
+                total += sp
+        return total
+
+    for k in range(len(phrases)):
+        cur = line_width(lines[-1])
+        if lines[-1] and cur + d.textlength(phrases[k][0], font=f) > W - 220:
             lines.append([])
         lines[-1].append(k)
     return lines
@@ -137,8 +300,8 @@ def draw_subs(img, phrases, t, layout):
     lines, sz = layout
     d = ImageDraw.Draw(img); f = font(sz, True); sp = d.textlength(" ", font=f)
     cur = 0
-    for k, (_, st) in enumerate(phrases):
-        if t >= st - 0.05: cur = k
+    for k, p in enumerate(phrases):
+        if t >= p[1] - 0.05: cur = k
     li = next(i for i, L in enumerate(lines) if cur in L)
     start = (li // 2) * 2; shown = lines[start:start + 2]
     a = ease(t / 0.25); lh = int(sz * 1.42)
@@ -146,17 +309,19 @@ def draw_subs(img, phrases, t, layout):
     d.rounded_rectangle([60, SUB_Y, W - 60, SUB_Y + len(shown) * lh + 44], 36, fill=SUB_BOX + (int(230 * a),))
     for r, L in enumerate(shown):
         widths = [d.textlength(phrases[k][0], font=f) for k in L]
-        x = (W - (sum(widths) + sp * (len(L) - 1))) / 2; y = SUB_Y + 20 + r * lh
-        for k, wd in zip(L, widths):
+        gaps = [sp if (i and _p_sp(phrases[k])) else 0 for i, k in enumerate(L)]
+        x = (W - (sum(widths) + sum(gaps))) / 2; y = SUB_Y + 20 + r * lh
+        for n, (k, wd) in enumerate(zip(L, widths)):
+            x += gaps[n]
             col = HL if k == cur else (255, 255, 255)
-            d.text((x, y), phrases[k][0], font=f, fill=col + (int(255 * a),)); x += wd + sp
+            d.text((x, y), phrases[k][0], font=f, fill=col + (int(255 * a),)); x += wd
 
 
 def sub_layout(phrases):
     d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     sz = 64
     while sz > 44:
-        biggest = max(d.textlength(w, font=font(sz, True)) for w, _ in phrases)
+        biggest = max(d.textlength(p[0], font=font(sz, True)) for p in phrases)
         if biggest <= W - 220: break
         sz -= 2
     return wrap(phrases, d, sz), sz
@@ -333,7 +498,7 @@ def render_job(job, workdir, log=print):
     max_chars = int(os.environ.get("MAX_CHARS", "700"))
     if total_chars > max_chars:
         raise ValueError(f"script too long: {total_chars} chars > {max_chars}. Shorten it.")
-    tts.STATS.update(hits=0, misses=0, chars_billed=0)
+    tts.STATS.update(hits=0, misses=0, chars_billed=0, voice_fallbacks=0)
     model, left = tts.pick_model()
     log(f"model={model} credits_left={left} chars={total_chars}")
 
@@ -355,13 +520,13 @@ def render_job(job, workdir, log=print):
     for i, s in enumerate(scenes):
         mp3 = os.path.join(workdir, f"v{i}.mp3")
         try:
-            align = tts.synth(s["text"], mp3, voice, model,
-                              " ".join(texts[:i]) or None, " ".join(texts[i + 1:]) or None)
+            align, words = tts.synth_ex(s["text"], mp3, voice, model,
+                                        " ".join(texts[:i]) or None, " ".join(texts[i + 1:]) or None)
         except RuntimeError:
-            if model == tts.MODEL: raise
+            if tts.PROVIDER != "elevenlabs" or model == tts.MODEL: raise
             log(f"fallback {model} failed, retry with {tts.MODEL}"); model = tts.MODEL
-            align = tts.synth(s["text"], mp3, voice, model,
-                              " ".join(texts[:i]) or None, " ".join(texts[i + 1:]) or None)
+            align, words = tts.synth_ex(s["text"], mp3, voice, model,
+                                        " ".join(texts[:i]) or None, " ".join(texts[i + 1:]) or None)
         a, sr = sf.read(mp3) if mp3.endswith(".wav") else _decode(mp3)
         dur = len(a) / sr + VO + (1.3 if i == len(scenes) - 1 else GAP)
         last = i == len(scenes) - 1
@@ -371,7 +536,7 @@ def render_job(job, workdir, log=print):
             except Exception as e: log(f"anim parse failed: {e}")
         im = load_svg(s.get("svg")) or load_image(s.get("image_url"), workdir)
         if last and prod is not None and im is None: im = prod
-        ph = phrases_with_times(s["text"], align, VO)
+        ph = phrases_from_timings(s["text"], words, align, VO)
         # loudness envelope of this scene's voice (mascot lip-sync), one value per video frame
         mono = a.mean(axis=1) if a.ndim > 1 else a
         hop = max(1, int(sr / FPS)); nfr = int(len(mono) / hop) + 1
@@ -477,7 +642,8 @@ def render_job(job, workdir, log=print):
                     "-shortest", "-movflags", "+faststart", out_tmp], check=True)
     os.replace(out_tmp, out)
     return dict(path=out, cover=os.path.join(workdir, "cover.jpg"), duration=round(T, 2), chars=total_chars, model=model, credits_left=left, music=music_info,
-                assets_saved=saved_assets, tts_cache_hits=tts.STATS['hits'], tts_new=tts.STATS['misses'], chars_billed=tts.STATS['chars_billed'])
+                assets_saved=saved_assets, tts_cache_hits=tts.STATS['hits'], tts_new=tts.STATS['misses'], chars_billed=tts.STATS['chars_billed'],
+                tts_provider=tts.PROVIDER, tts_voice_fallbacks=tts.STATS['voice_fallbacks'])
 
 
 def _decode(mp3):

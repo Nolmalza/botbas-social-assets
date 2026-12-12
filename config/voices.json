@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "default_provider": "edge",
+  "default_alias": "default",
+  "aliases": {
+    "bas2":  {"edge": "th-TH-NiwatNeural"},
+    "mali":  {"edge": "th-TH-PremwadeeNeural"},
+    "oaw1":  {"edge": "th-TH-PremwadeeNeural"},
+    "7xw5jhann90bnfojq5da": {"edge": "th-TH-PremwadeeNeural"},
+    "default": {"edge": "th-TH-PremwadeeNeural"}
+  },
+  "providers": {
+    "edge": {
+      "rate": "+15%",
+      "fallback_voices": ["th-TH-NiwatNeural"],
+      "voices": {"default": "th-TH-PremwadeeNeural"}
+    },
+    "google": {
+      "model": "chirp-3-hd",
+      "language_code": "th-TH",
+      "voices": {"default": ""},
+      "note": "GOOGLE_TTS_API_KEY is blank; voice selection pending owner approval"
+    },
+    "elevenlabs": {
+      "voices": {"zie": "", "7XW5JhaNn90bnFojQ5DA": "7XW5JhaNn90bnFojQ5DA"}
+    }
+  }
+}

@@ -26,3 +26,29 @@ Backups contain the ElevenLabs key: never put them in a public place.
 
 ## Rebuild the Make scenario
 Make → Create scenario → ⋯ → Import Blueprint → `ops/make-reels-scenario.blueprint.json`; replace `{{ENGINE_URL}}` (3×) and `{{ENGINE_TOKEN}}` (3×), choose the Facebook Pages connection in the 4 Facebook modules, scheduling = on-demand, activate. Update the scenario id in the scheduled task prompt if it changed.
+
+## Self-publisher — reels-queue (2026-12-12)
+
+The VPS posts Facebook Reels/photos itself; it no longer depends on Make. (Voice/TTS is unchanged —
+a separate voice change is ordered separately.)
+
+- **Queue**: GitHub branch `reels-queue` (orphan) of `Nolmalza/botbas-social-assets`, cloned at
+  `/opt/reels-queue`. `jobs/*.json` = work items, `results/*.json` = outcomes (pushed back to GitHub).
+- **Locks**: `/opt/reels-queue-state/` (outside git). `<id>.started` is written the moment a job starts;
+  a locked job is never re-posted automatically, even after an error (delete the lock to retry by hand).
+- **Publisher**: `/opt/reels-engine/ops/publisher.py`, run every minute by `reels-publisher.timer`
+  (flock-guarded, one job per run). Log `/var/log/reels-publisher.log` (logrotate keeps 14 days; no tokens).
+- **Job format**:
+  - Video: `{"id","page_id","job_json","caption","comment"}` — `job_json` is the render payload (scenes, voice, …).
+  - Photo: `{"id","page_id","type":"photo","image_url","caption","comment"}` — posts `/{page_id}/photos`.
+- **PUBLISH_ENABLED** (`.env`): `0` (default) = render only → result `dry_run`; `1` = actually post to Facebook.
+- **Result** `results/<id>.json`: `{"id","status":"posted"|"dry_run"|"error","video_id","comment_id","video_url","duration","error"}`.
+- Page token per page_id: `.env` `FB_PAGE_TOKEN_<page_id>`. GitHub token: `.env` `GITHUB_TOKEN` (used via git
+  credential helper — never embed the token in a URL).
+
+### Restore / recover
+- Queue state (locks) is inside the daily `ops/backup.sh` archive as `reels-queue-state/`; after
+  `restore.sh` it is moved back to `/opt/reels-queue-state` automatically.
+- Re-clone the queue: `git clone --branch reels-queue --single-branch https://github.com/Nolmalza/botbas-social-assets /opt/reels-queue`.
+- Dry-run test (no cost, no post): set `.env` `TTS_PROVIDER=dummy` + `PUBLISH_ENABLED=0`, drop a job into
+  `jobs/`, run `python3 /opt/reels-engine/ops/publisher.py`, check `results/<id>.json` = `dry_run`, then restore TTS.

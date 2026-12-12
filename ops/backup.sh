@@ -19,7 +19,12 @@ ITEMS=(.env)
 [ -d data/tts_cache ] && ITEMS+=(data/tts_cache)
 [ -f data/music_history.json ] && ITEMS+=(data/music_history.json)
 [ -d data/jobs ] && ITEMS+=(data/jobs)
-tar -czf "$OUT.tmp" "${ITEMS[@]}"
+STATE=/opt/reels-queue-state
+if [ -d "$STATE" ]; then
+  tar -czf "$OUT.tmp" "${ITEMS[@]}" -C /opt reels-queue-state
+else
+  tar -czf "$OUT.tmp" "${ITEMS[@]}"
+fi
 mv "$OUT.tmp" "$OUT"; chmod 600 "$OUT"
 # integrity check
 tar -tzf "$OUT" > /dev/null

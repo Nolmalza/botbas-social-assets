@@ -171,3 +171,4 @@
 2026-12-13 | pipguard | 2026-12-13__pipguard-breakeven-stop-timing.html | 1455065131014516_122117246175531714
 2026-12-13 | balongtun | 2026-12-13__balongtun-t-plus-1-settlement.html | 1295892436946279_122139803175485051
 2026-12-13 | pipvps | 2026-12-13__pipvps-mt5-webrequest-allowed-url.html | 1524866904032846_122118225231545831
+2026-12-13 | copysync | 2026-12-13__copysync-stop-copying-open-trades.html | 1460126263846229_122117829525546884

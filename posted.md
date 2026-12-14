@@ -173,3 +173,4 @@
 2026-12-13 | pipvps | 2026-12-13__pipvps-mt5-webrequest-allowed-url.html | 1524866904032846_122118225231545831
 2026-12-13 | copysync | 2026-12-13__copysync-stop-copying-open-trades.html | 1460126263846229_122117829525546884
 2026-12-14 | pipguard | 2026-12-14__pipguard-confirmation-bias.html | 1455065131014516_122117435061531714
+2026-12-14 | pipvps | 2026-12-14__pipvps-market-watch-hide-symbols.html | 1524866904032846_122118513795545831

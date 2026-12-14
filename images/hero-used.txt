@@ -65,3 +65,4 @@ c0a2cccccccccca2 2026-12-10__google__elephant-goldfish-model
 20819e8a86868a38 2026-12-13__DayuanJiang__next-ai-draw-io
 868cec88c0a4b484 2026-12-13__mksglu__context-mode
 06b6d6a6004cec90 2026-12-14__anthropics__skills
+0030484c06862800 2026-12-14__reactive-resume__reactive-resume

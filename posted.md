@@ -179,3 +179,4 @@
 2026-12-15 | balongtun | 2026-12-15__balongtun-covered-call-etf.html | 1295892436946279_122140821543485051
 2026-12-15 | botbas.ai-evening | 2026-12-15__andrewyng__openworker.html | 1329331323597315_122135961681477270
 2026-12-15 | pipvps | 2026-12-15__pipvps-vps-not-profit-booster.html | 1524866904032846_122118845625545831
+2026-12-15 | copysync | 2026-12-15__copysync-breakeven-stop-too-early-v2.html | 1460126263846229_122118464331546884

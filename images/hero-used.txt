@@ -70,3 +70,4 @@ c87880a5e7e7a78c 2026-12-15__QingYunA__answer-me-with-html
 4e969696b075b1b3 2026-12-15__andrewyng__openworker
 783e5c3633333313 2026-12-16__elie222__inbox-zero
 c8e5d1959191d346 2026-12-16__apify__apify-mcp-server
+10d0e8a2a688a2a2 2026-12-17__FrigadeHQ__yogurt

@@ -72,3 +72,4 @@ c87880a5e7e7a78c 2026-12-15__QingYunA__answer-me-with-html
 c8e5d1959191d346 2026-12-16__apify__apify-mcp-server
 10d0e8a2a688a2a2 2026-12-17__FrigadeHQ__yogurt
 02a6e6a6d080d1a8 2026-12-17__Panniantong__Agent-Reach
+68e0e06810303030 2026-12-18__shanraisshan__claude-code-best-practice

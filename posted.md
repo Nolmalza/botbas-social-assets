@@ -192,3 +192,4 @@
 2026-12-17 | copysync | 2026-12-17__copysync-profit-factor-check.html | 1460126263846229_122119087833546884
 2026-12-18 | pipguard | 2026-12-18__pipguard-stochastic-trend-zone-v2.html | 1455065131014516_122118456315531714
 2026-12-18 | balongtun | 2026-12-18__balongtun-large-vs-small-cap-voo-vb.html | 1295892436946279_122142218793485051
+2026-12-18 | pipvps | 2026-12-18__pipvps-no-cracked-software.html | 1524866904032846_122119765131545831

@@ -74,3 +74,4 @@ c8e5d1959191d346 2026-12-16__apify__apify-mcp-server
 02a6e6a6d080d1a8 2026-12-17__Panniantong__Agent-Reach
 68e0e06810303030 2026-12-18__shanraisshan__claude-code-best-practice
 1716600000903121 2026-12-18__jingyaogong__minimind
+7fdbc5c5c5c3dbff 2026-12-18__jingyaogong__minimind

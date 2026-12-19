@@ -196,3 +196,4 @@
 2026-12-18 | copysync | 2026-12-18__copysync-engulfing-candle-context.html | 1460126263846229_122119375977546884
 2026-12-19 | pipguard | 2026-12-19__pipguard-double-top-neckline.html | 1455065131014516_122118676335531714
 2026-12-19 | botbas.ai | 2026-12-19__Leonxlnx__taste-skill.html | 1329331323597315_122136813039477270
+2026-12-19 | balongtun | 2026-12-19__balongtun-etf-not-always-diversified.html | 1295892436946279_122142584175485051

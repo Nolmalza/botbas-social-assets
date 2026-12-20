@@ -199,3 +199,4 @@
 2026-12-19 | balongtun | 2026-12-19__balongtun-etf-not-always-diversified.html | 1295892436946279_122142584175485051
 2026-12-19 | pipvps | 2026-12-19__pipvps-mt5-status-bar-connection.html | 1524866904032846_122120052705545831
 2026-12-19 | copysync | 2026-12-19__copysync-partial-take-profit.html | 1460126263846229_122119698627546884
+2026-12-20 | pipguard | 2026-12-20__pipguard-overtrading-trade-limit-v2.html | 1455065131014516_122118900387531714

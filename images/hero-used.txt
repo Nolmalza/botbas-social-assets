@@ -78,3 +78,4 @@ c8e5d1959191d346 2026-12-16__apify__apify-mcp-server
 fefcbcd0d8b8f8f5 2026-12-19__Leonxlnx__taste-skill
 59088c49629c0c0c 2026-12-19__langgenius__dify
 001278ec0cf0c812 2026-12-20__fastrepl__anarlog
+0561212121616171 2026-12-20__iOfficeAI__OfficeCLI

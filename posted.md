@@ -213,3 +213,4 @@
 2026-12-22 | pipvps | 2026-12-22__pipvps-one-antivirus-only.html | 1524866904032846_122120994027545831
 2026-12-22 | copysync | 2026-12-22__copysync-size-creep-after-wins.html | 1460126263846229_122120484033546884
 2026-12-23 | pipguard | 2026-12-23__pipguard-pip-value-lot-size.html | 1455065131014516_122119551231531714
+2026-12-23 | balongtun | 2026-12-23__balongtun-xlk-vs-voo-sector-vs-broad-v2.html | 1295892436946279_122144861859485051

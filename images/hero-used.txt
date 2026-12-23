@@ -84,3 +84,4 @@ c0cec9c123a3a326 2026-12-21__MengTo__Skills
 0060365f175a5811 2026-12-22__unclecode__crawl4ai
 0833f4988ace7601 2026-12-22__erkamyaman__rust-anything
 06a68686f0809497 2026-12-23__magnitudedev__magnitude
+03131a9854ca2532 2026-12-23__DeusData__codebase-memory-mcp

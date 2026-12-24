@@ -86,3 +86,4 @@ c0cec9c123a3a326 2026-12-21__MengTo__Skills
 06a68686f0809497 2026-12-23__magnitudedev__magnitude
 03131a9854ca2532 2026-12-23__DeusData__codebase-memory-mcp
 0018e0c2da1e1a96 2026-12-24__addyosmani__agent-skills
+49071717170f373f 2026-12-24__nextlevelbuilder__ui-ux-pro-max-skill

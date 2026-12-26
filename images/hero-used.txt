@@ -89,3 +89,4 @@ c0cec9c123a3a326 2026-12-21__MengTo__Skills
 49071717170f373f 2026-12-24__nextlevelbuilder__ui-ux-pro-max-skill
 f0f094864cccf0f0 2026-12-25__kalil0321__reverse-api-engineer
 06b2b6a6a010d193 2026-12-26__Leonxlnx__cinetic
+c0c0a0a4aaa7c0c0 2026-12-26__docling-project__docling

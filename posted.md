@@ -229,3 +229,4 @@
 2026-12-25 | copysync | 2026-12-25__copysync-ma-pullback-entry.html | 1460126263846229_122121274023546884
 2026-12-26 | pipguard | 2026-12-26__pipguard-overconfidence-win-streak.html | 1455065131014516_122120106219531714
 2026-12-26 | balongtun | 2026-12-26__balongtun-real-vs-nominal-return.html | 1295892436946279_122146604535485051
+2026-12-26 | botbas.ai | 2026-12-26__docling-project__docling.html | 1329331323597315_122138353611477270

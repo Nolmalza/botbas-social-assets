@@ -91,3 +91,4 @@ f0f094864cccf0f0 2026-12-25__kalil0321__reverse-api-engineer
 06b2b6a6a010d193 2026-12-26__Leonxlnx__cinetic
 c0c0a0a4aaa7c0c0 2026-12-26__docling-project__docling
 00b2f2d288149496 2026-12-27__aaif-goose__goose
+33f0cc4e4d192d2d 2026-12-27__CopilotKit__CopilotKit

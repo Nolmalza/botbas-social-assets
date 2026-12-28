@@ -236,3 +236,4 @@
 2026-12-27 | balongtun | 2026-12-27__balongtun-pe-ratio-explained.html | 1295892436946279_122147210049485051
 2026-12-27 | pipvps | 2026-12-27__pipvps-event-viewer-unexpected-restart.html | 1524866904032846_122122554195545831
 2026-12-27 | copysync | 2026-12-27__copysync-pip-value-lot-size.html | 1460126263846229_122121724197546884
+2026-12-28 | pipguard | 2026-12-28__pipguard-range-trading-edges.html | 1455065131014516_122120495607531714

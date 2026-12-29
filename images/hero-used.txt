@@ -95,3 +95,4 @@ c0c0a0a4aaa7c0c0 2026-12-26__docling-project__docling
 8094908294988482 2026-12-28__Thysrael__Horizon
 030b256149730707 2026-12-28__opendatalab__MinerU
 cccc6ccccc8c00c0 2026-12-29__tigerless-labs__cost-xray
+0000aa2b13000000 2026-12-29__sickn33__agentic-awesome-skills

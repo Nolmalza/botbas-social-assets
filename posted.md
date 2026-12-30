@@ -248,3 +248,4 @@
 2026-12-29 | pipvps | 2026-12-29__pipvps-vps-info-notes-sheet-v2.html | 1524866904032846_122123185365545831
 2026-12-30 | copysync | 2026-12-30__copysync-expectancy-beats-win-rate.html | 1460126263846229_122122236429546884
 2026-12-30 | pipguard | 2026-12-30__pipguard-losing-streak-risk-per-trade.html | 1455065131014516_122120885433531714
+2026-12-30 | balongtun | 2026-12-30__balongtun-sp500-entry-rules.html | 1295892436946279_122148599805485051

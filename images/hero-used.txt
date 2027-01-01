@@ -101,3 +101,4 @@ e0ccccccccccccce 2026-12-30__opendataloader-project__opendataloader-pdf
 7de7c7c7c7c7e7e7 2026-12-31__NVIDIA__garak
 606469585c657475 2026-12-31__0x0funky__agent-sprite-forge
 909c3777653c3ed1 2027-01-01__Kilo-Org__kilocode
+06c6c6b6c848ac92 2027-01-01__rtk-ai__rtk
